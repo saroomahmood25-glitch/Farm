@@ -1,0 +1,6 @@
+{
+  "name": "AgriPulse AI Engine",
+  "description": "An AI-powered agricultural workspace and marketplace facilitating sustainable crop optimization, diagnostics, and smart contract trades in Yala, Thailand.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
